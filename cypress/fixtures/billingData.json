@@ -1,0 +1,12 @@
+{
+  "firstName": "Rafael",
+  "lastName": "Teste",
+  "company": "Lina Corp",
+  "email": "rafael@teste.com",
+  "country": 1,
+  "city": 1,
+  "zip": "123456",
+  "address": "123 Carredon Road",
+  "notes": "Nada a declarar",
+  "acceptTerms": true
+}

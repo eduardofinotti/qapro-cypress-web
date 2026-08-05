@@ -1,0 +1,8 @@
+Beneficios
+
+Organização
+Reaproveitamento de código - Menos código repetido
+Manutenção mais fácil
+Testes mais limpos
+Melhor leitura - diminuindo a curva de aprendizado
+Escalabilidade
