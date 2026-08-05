@@ -65,7 +65,19 @@ describe("Cadastro usuário", () => {
     );
   });
 
-  it.only("Cadastro de usuário com sucesso", () => {
+   it("Cadastro de usuário com senha menor 6 digitos", () => {
+    registerPage.fillForm({
+      name: user_data.name,
+      email: user_data.email,
+      password: "123",
+    });
+    registerPage.submit();
+    registerPage.assertErrorMessage(
+      "O campo senha deve ter pelo menos 6 dígitos",
+    );
+  });
+
+  it("Cadastro de usuário com sucesso", () => {
     const name = faker.person.fullName();
 
     registerPage.fillForm({
