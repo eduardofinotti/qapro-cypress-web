@@ -72,9 +72,7 @@ describe("Cadastro usuário", () => {
       password: "123",
     });
     registerPage.submit();
-    registerPage.assertErrorMessage(
-      "O campo senha deve ter pelo menos 6 dígitos",
-    );
+    registerPage.assertErrorMessage("O campo senha deve ter pelo menos 6 dígitos");
   });
 
   it("Cadastro de usuário com sucesso", () => {
